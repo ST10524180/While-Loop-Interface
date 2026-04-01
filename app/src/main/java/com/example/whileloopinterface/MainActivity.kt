@@ -38,7 +38,7 @@ class MainActivity : ComponentActivity() {
                     i++
                 }
                 resultText.text = result
-            }
+
 
 
         }
